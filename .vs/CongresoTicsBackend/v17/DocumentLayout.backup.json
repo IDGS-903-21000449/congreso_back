@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|c:\\users\\luisg\\onedrive\\documentos\\mena\\congresoticsbackend\\controller\\participantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|solutionrelative:controller\\participantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|c:\\users\\luisg\\onedrive\\documentos\\mena\\congresoticsbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|c:\\users\\luisg\\onedrive\\documentos\\mena\\congresoticsbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|c:\\users\\luisg\\onedrive\\documentos\\mena\\congresoticsbackend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|c:\\users\\luisg\\onedrive\\documentos\\mena\\congresoticsbackend\\models\\participantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D73711-E842-BC4B-4020-58474E944FA8}|CongresoTicsBackend.csproj|solutionrelative:models\\participantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:10:52.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T04:08:56.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ParticipantesController.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Controller\\ParticipantesController.cs",
+              "RelativeDocumentMoniker": "Controller\\ParticipantesController.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Controller\\ParticipantesController.cs",
+              "RelativeToolTip": "Controller\\ParticipantesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:08:07.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:07:20.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Participantes.cs",
+              "DocumentMoniker": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Models\\Participantes.cs",
+              "RelativeDocumentMoniker": "Models\\Participantes.cs",
+              "ToolTip": "C:\\Users\\LuisG\\OneDrive\\Documentos\\Mena\\CongresoTicsBackend\\Models\\Participantes.cs",
+              "RelativeToolTip": "Models\\Participantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:06:24.724Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
